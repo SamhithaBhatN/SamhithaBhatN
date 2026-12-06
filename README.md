@@ -1,35 +1,42 @@
+
 # Hi 👋, I'm Samhitha Bhat
 
-### MCA Student | Software Development | Python & Flask
+### MCA Student | Software Development | Python & Java
 
-I'm a Computer Applications graduate and MCA student passionate about software development, problem-solving, and building practical applications.
+I'm a Computer Applications graduate and MCA student interested in software development, problem-solving, and building practical applications.
 
-I enjoy turning ideas into functional software, strengthening my computer science fundamentals, and learning through hands-on development.
+I enjoy learning new technologies, strengthening my computer science fundamentals, and transforming ideas into useful software solutions.
 
-- 🎓 **MCA:** Alva's Institute of Engineering and Technology (AIET), Mijar
-- 🎓 **BCA:** Alva's College, Moodbidri
-- 📊 **BCA CGPA:** 8.61/10
-- 💻 **Interests:** Software Development, Backend Development, Full Stack Development, DSA, Databases, and AI
-- 💎 **Coding Achievement:** 1,000+ problems solved on CodeChef
-- 🎯 **Goal:** Become job-ready for software development opportunities by the end of 2027.
-
-\<p align="left">   \<a href="[https://samhitha-portfolio.onrender.com/](https://samhitha-portfolio.onrender.com/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>   \</a>   \<a href="[https://github.com/SamhithaBhatN](https://github.com/SamhithaBhatN)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/samhithabhat31/](https://www.linkedin.com/in/samhithabhat31/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://www.codechef.com/users/samhitha_bhat](https://www.codechef.com/users/samhitha_bhat)">     \<img src="[https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef"/>   \</a> \</p>
+<p align="left">
+  <a href="https://samhitha-portfolio.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/SamhithaBhatN">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/samhithabhat31/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.codechef.com/users/samhitha_bhat">
+    <img src="https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Pursuing MCA at Alva's Institute of Engineering and Technology (AIET), Mijar.
-- 🐍 Interested in Python programming and backend application development.
-- 🌐 Building responsive and user-friendly web applications.
-- 🗄️ Learning SQL, DBMS, database design, and data management.
-- 🧠 Practising Data Structures and Algorithms to strengthen problem-solving.
-- 💡 Exploring software engineering, application development, and AI-powered solutions.
-- 🧪 Interested in software testing, debugging, and maintainable code.
-- 📊 Experienced with data analysis and machine learning fundamentals through projects and internships.
-- 🤝 NSS Volunteer and Bharath Scouts & Guides Member.
+- 🎓 Pursuing **Master of Computer Applications (MCA)** at Alva's Institute of Engineering and Technology (AIET), Mijar.
+- 🎓 Completed **Bachelor of Computer Applications (BCA)** from Alva's College, Moodbidri.
+- 📊 BCA CGPA: **8.61/10**
+- 💻 Interested in software development, backend development, and full-stack applications.
+- 🐍 Exploring Python, Flask, Java, and Spring Boot.
+- 🗄️ Learning SQL, DBMS, and database management.
+- 🧠 Practising Data Structures and Algorithms.
+- 💎 Solved **1,000+ programming problems** on CodeChef.
+- 🎯 Working towards becoming job-ready for software development opportunities by the end of 2027.
 
-My goal is to develop the technical knowledge and practical skills needed to design, build, test, and maintain useful software applications.
+I believe in learning by building, practising consistently, and improving through real-world problem-solving.
 
 ---
 
@@ -37,33 +44,34 @@ My goal is to develop the technical knowledge and practical skills needed to des
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,c,java,html,css,js](https://skillicons.dev/icons?i=python,c,java,html,css,js)" alt="Python, C, Java, HTML, CSS and JavaScript"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js" alt="Python, C, Java, HTML, CSS and JavaScript" />
+</p>
 
-### Frameworks, Databases & Tools
+### Frameworks, Databases and Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=flask,spring,bootstrap,mysql,sqlite,git,github,vscode](https://skillicons.dev/icons?i=flask,spring,bootstrap,mysql,sqlite,git,github,vscode)" alt="Flask, Spring, Bootstrap, MySQL, SQLite, Git, GitHub and VS Code"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,spring,bootstrap,mysql,sqlite,git,github,vscode" alt="Flask, Spring, Bootstrap, MySQL, SQLite, Git, GitHub and VS Code" />
+</p>
 
-### Data Analysis & Machine Learning
+### Data Analysis and Machine Learning
 
 - Python, Pandas and NumPy
 - Scikit-learn
 - Exploratory Data Analysis (EDA)
 - Data preprocessing and validation
 - Classification algorithms
-- CSV data processing and reporting
+- Data analysis and reporting
 
-### Areas of Interest
+### Core Computer Science
 
-- Software Development and Engineering
-- Python and Backend Development
-- Full Stack Web Development
-- Data Structures and Algorithms
-- SQL and Database Management
 - Object-Oriented Programming
+- Data Structures and Algorithms
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering
 - Software Testing and Debugging
-- Operating Systems and Computer Networks
-- Data Analysis and Artificial Intelligence
-- Cloud Computing and Deployment
 
 ---
 
@@ -71,28 +79,30 @@ My goal is to develop the technical knowledge and practical skills needed to des
 
 ### 1. BudgetWise — Personal Finance Management System
 
-A personal finance web application designed to help users organise their finances, manage transactions, track budgets, and monitor savings goals.
+A personal finance management web application designed to help users organise their finances, track transactions, manage budgets, and monitor savings goals.
 
 **Key Features**
 
-- User authentication and user-specific data management.
+- User registration and authentication.
 - Income and expense tracking.
 - Transaction categorisation.
-- Budget creation and tracking.
-- Savings goals and reminders.
+- Budget creation and monitoring.
+- Savings goal management.
 - Financial reports and summaries.
-- Database-backed application functionality.
-- Automated testing.
+- Database-backed data management.
+- Automated application testing.
 
-**Tech Stack:** Python, Flask, SQLAlchemy, MySQL, WTForms, Bootstrap
+**Technologies:** Python, Flask, MySQL, SQLAlchemy, WTForms, Bootstrap
 
 **Testing:** 53 tests passed in the documented project test run.
 
-\<a href="[https://github.com/SamhithaBhatN/BudgetWise](https://github.com/SamhithaBhatN/BudgetWise)">   \<img src="[https://img.shields.io/badge/View%20Repository-BudgetWise-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-BudgetWise-black?style=for-the-badge\&logo=github)" alt="BudgetWise Repository"/> \</a>
+**Repository:** [View BudgetWise](https://github.com/SamhithaBhatN/BudgetWise)
 
-### 2. Developer Portfolio Website
+---
 
-A personal portfolio showcasing my education, technical skills, projects, internships, certifications, and professional profile.
+### 2. Personal Developer Portfolio
+
+A personal portfolio website showcasing my education, technical skills, projects, internships, certifications, and professional profile.
 
 **Highlights**
 
@@ -100,10 +110,15 @@ A personal portfolio showcasing my education, technical skills, projects, intern
 - Technical skills and project showcase.
 - Internship experience and certifications.
 - Resume and professional links.
+- Responsive website design.
 
-**Tech Stack:** Python, Flask, HTML, CSS, JavaScript
+**Technologies:** Python, Flask, HTML, CSS, JavaScript
 
-\<a href="[https://samhitha-portfolio.onrender.com/](https://samhitha-portfolio.onrender.com/)">   \<img src="[https://img.shields.io/badge/Live%20Website-Visit%20Portfolio-blue?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Live%20Website-Visit%20Portfolio-blue?style=for-the-badge\&logo=googlechrome)" alt="Live Portfolio"/> \</a> \<a href="[https://github.com/SamhithaBhatN/Portfolio](https://github.com/SamhithaBhatN/Portfolio)">   \<img src="[https://img.shields.io/badge/View%20Repository-Portfolio-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-Portfolio-black?style=for-the-badge\&logo=github)" alt="Portfolio Repository"/> \</a>
+**Live Website:** [Visit Portfolio](https://samhitha-portfolio.onrender.com/)
+
+**Repository:** [View Portfolio Source Code](https://github.com/SamhithaBhatN/Portfolio)
+
+---
 
 ### 3. SnackQ — Smart Canteen Order & Queue System
 
@@ -118,7 +133,9 @@ A team-based academic project developed during the sixth semester of BCA to impr
 
 **Project Type:** BCA Sixth-Semester Team Project
 
-\<a href="[https://github.com/SamhithaBhatN/SnackQ](https://github.com/SamhithaBhatN/SnackQ)">   \<img src="[https://img.shields.io/badge/View%20Repository-SnackQ-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-SnackQ-black?style=for-the-badge\&logo=github)" alt="SnackQ Repository"/> \</a>
+**Repository:** [View SnackQ](https://github.com/SamhithaBhatN/SnackQ)
+
+---
 
 ### 4. Student Performance Analytics System
 
@@ -133,13 +150,15 @@ A Python-based data analysis project developed during the EWB Edu Tech Python wi
 - Compares department-wise performance.
 - Exports processed results to CSV reports.
 
-**Tech Stack:** Python, Pandas, NumPy, CSV
+**Technologies:** Python, Pandas, NumPy, CSV
 
-\<a href="[https://github.com/SamhithaBhatN/Student-Performance-Analytics](https://github.com/SamhithaBhatN/Student-Performance-Analytics)">   \<img src="[https://img.shields.io/badge/View%20Repository-Student%20Analytics-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-Student%20Analytics-black?style=for-the-badge\&logo=github)" alt="Student Analytics Repository"/> \</a>
+**Repository:** [View Project](https://github.com/SamhithaBhatN/Student-Performance-Analytics)
+
+---
 
 ### 5. HTML & CSS Internship Portfolio
 
-A responsive portfolio website developed during the EWB Edu Tech HTML/CSS internship.
+A responsive portfolio website developed during the EWB Edu Tech HTML and CSS internship.
 
 **Highlights**
 
@@ -148,9 +167,11 @@ A responsive portfolio website developed during the EWB Edu Tech HTML/CSS intern
 - Desktop and mobile compatibility.
 - Project documentation and screenshots.
 
-**Tech Stack:** HTML5, CSS3
+**Technologies:** HTML5, CSS3
 
-\<a href="[https://github.com/SamhithaBhatN/HTML-CSS-Internship-Portfolio](https://github.com/SamhithaBhatN/HTML-CSS-Internship-Portfolio)">   \<img src="[https://img.shields.io/badge/View%20Repository-HTML--CSS--Portfolio-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-HTML--CSS--Portfolio-black?style=for-the-badge\&logo=github)" alt="HTML CSS Repository"/> \</a>
+**Repository:** [View Project](https://github.com/SamhithaBhatN/HTML-CSS-Internship-Portfolio)
+
+---
 
 ### 6. JavaScript Web Development Internship Project
 
@@ -163,9 +184,9 @@ A web development project completed as part of the EWB Edu Tech JavaScript inter
 - Project organisation and documentation.
 - Git and GitHub version control.
 
-**Tech Stack:** JavaScript, HTML, CSS
+**Technologies:** JavaScript, HTML, CSS
 
-\<a href="[https://github.com/SamhithaBhatN/ewb-javascript-internship](https://github.com/SamhithaBhatN/ewb-javascript-internship)">   \<img src="[https://img.shields.io/badge/View%20Repository-JavaScript%20Internship-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-JavaScript%20Internship-black?style=for-the-badge\&logo=github)" alt="JavaScript Internship Repository"/> \</a>
+**Repository:** [View Project](https://github.com/SamhithaBhatN/ewb-javascript-internship)
 
 ---
 
@@ -175,24 +196,25 @@ Currently developing individual academic projects as part of my MCA programme.
 
 ### 7. Prerequisite-Aware Academic Learning and Recovery System
 
-\<kbd>IN PROGRESS\</kbd>
+**Status:** 🚧 In Progress
 
-An academic learning application focused on programming knowledge and identifying learning gaps to support concept-based improvement.
+An academic application focused on Java programming, designed to provide a structured environment for programming-related learning and practice.
 
 **Development Focus**
 
-- Java programming.
-- Application development.
-- Backend and database integration.
-- User-facing application functionality.
+- Java programming concepts.
+- Essential application functionality.
+- Backend development.
+- Database integration.
+- User-facing application features.
 
-**Tech Stack:** Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Thymeleaf
+**Technologies:** Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Thymeleaf
 
 ### 8. Intelligent Emergency Evacuation Route and Connectivity Analyzer
 
-\<kbd>IN PROGRESS\</kbd>
+**Status:** 🚧 In Progress
 
-A terminal-based application designed to analyse building connectivity and explore evacuation routes using graph algorithms.
+A terminal-based Java application designed to analyse building connectivity and explore evacuation routes using graph-based algorithms.
 
 **Planned Core Concepts**
 
@@ -200,7 +222,8 @@ A terminal-based application designed to analyse building connectivity and explo
 - Breadth-First Search (BFS).
 - Depth-First Search (DFS).
 - Graph connectivity analysis.
-- Weighted graphs and Dijkstra's shortest-path algorithm.
+- Weighted graphs.
+- Dijkstra's shortest-path algorithm.
 
 **Development Scope**
 
@@ -208,7 +231,7 @@ A terminal-based application designed to analyse building connectivity and explo
 - Allows manual entry of locations and connections.
 - Multiple floors may be considered as a future extension.
 
-**Tech Stack:** Java, Data Structures and Algorithms
+**Technologies:** Java, Data Structures and Algorithms
 
 ---
 
@@ -220,13 +243,13 @@ A terminal-based application designed to analyse building connectivity and explo
 
 - Worked with Python programming and AI-related concepts.
 - Developed a Student Performance Analytics System.
-- Implemented data validation, marks and attendance analysis, and grade calculations.
+- Implemented data validation and student performance calculations.
 - Generated class-level and subject-wise statistics.
 - Maintained project documentation and source code on GitHub.
 
 **Technologies:** Python, Pandas, NumPy, CSV, Git, GitHub
 
-[View Project: Student Performance Analytics](https://github.com/SamhithaBhatN/Student-Performance-Analytics)
+[View Project](https://github.com/SamhithaBhatN/Student-Performance-Analytics)
 
 ### 🌐 JavaScript Web Development Intern — EWB Edu Tech
 
@@ -239,7 +262,7 @@ A terminal-based application designed to analyse building connectivity and explo
 
 **Technologies:** JavaScript, HTML, CSS, Git, GitHub
 
-[View Project: JavaScript Internship](https://github.com/SamhithaBhatN/ewb-javascript-internship)
+[View Project](https://github.com/SamhithaBhatN/ewb-javascript-internship)
 
 ### 🎨 HTML & CSS Intern — EWB Edu Tech
 
@@ -252,7 +275,7 @@ A terminal-based application designed to analyse building connectivity and explo
 
 **Technologies:** HTML5, CSS3, Responsive Web Design, Git, GitHub
 
-[View Project: HTML & CSS Portfolio](https://github.com/SamhithaBhatN/HTML-CSS-Internship-Portfolio)
+[View Project](https://github.com/SamhithaBhatN/HTML-CSS-Internship-Portfolio)
 
 ### 💻 Junior Software Developer Intern — YuvaIntern / NSDC Yuva Interns
 
@@ -265,7 +288,7 @@ A terminal-based application designed to analyse building connectivity and explo
 
 **Focus Areas:** Software Requirements, Project Planning, System Architecture, Technical Documentation
 
-[View Project: BudgetWise](https://github.com/SamhithaBhatN/BudgetWise)
+[View Project](https://github.com/SamhithaBhatN/BudgetWise)
 
 ### 📊 Data Science Intern — Elewayte
 
@@ -299,15 +322,13 @@ A terminal-based application designed to analyse building connectivity and explo
 - Strengthened logical thinking and algorithmic problem-solving.
 - Built consistency through regular coding practice.
 
-\<a href="[https://www.codechef.com/users/samhitha_bhat](https://www.codechef.com/users/samhitha_bhat)">   \<img src="[https://img.shields.io/badge/CodeChef-1000%2B%20Problems%20Solved-brown?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-1000%2B%20Problems%20Solved-brown?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="CodeChef 1000 Problems"/> \</a>
+[Visit CodeChef Profile](https://www.codechef.com/users/samhitha_bhat)
 
 ### 💎 CodeChef — 100-Day Coding Streak
 
 - Maintained a 100-day coding streak.
 - Earned the Diamond Streak Badge.
 - Developed discipline through consistent programming practice.
-
-\<a href="[https://www.codechef.com/users/samhitha_bhat](https://www.codechef.com/users/samhitha_bhat)">   \<img src="[https://img.shields.io/badge/CodeChef-100%20Day%20Streak-blue?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-100%20Day%20Streak-blue?style=for-the-badge\&logo=codechef\&logoColor=white)" alt="100 Day Coding Streak"/> \</a>
 
 ### 🏅 Naukri Campus Young Turks 2026
 
@@ -337,32 +358,33 @@ A terminal-based application designed to analyse building connectivity and explo
 
 I'm continuously strengthening my computer science fundamentals and practical development skills.
 
-| Area                     | Learning Focus                                                  |
-| ------------------------ | --------------------------------------------------------------- |
-| Python                   | OOP, exception handling, file handling, application development |
-| DSA                      | Arrays, strings, searching, sorting, hashing, problem-solving   |
-| SQL & DBMS               | Joins, subqueries, database design, normalisation               |
-| Computer Science         | Operating Systems, Computer Networks, OOP                       |
-| Backend Development      | Flask, Spring Boot, APIs, authentication, databases             |
-| Full Stack               | Responsive and functional web applications                      |
-| Software Engineering     | Testing, debugging, maintainability, documentation              |
-| Interview Preparation    | Coding assessments and technical concepts                       |
-| Professional Development | Communication and presentation skills                           |
+| Area | Learning Focus |
+|---|---|
+| Python | OOP, exception handling, file handling and application development |
+| Java | Object-Oriented Programming and application development |
+| DSA | Arrays, strings, searching, sorting, hashing and problem-solving |
+| SQL & DBMS | Joins, subqueries, database design and normalisation |
+| Computer Science | Operating Systems, Computer Networks and OOP |
+| Backend Development | Flask, Spring Boot, APIs and database integration |
+| Full Stack Development | Responsive and functional web applications |
+| Software Engineering | Testing, debugging, maintainability and documentation |
+| Interview Preparation | Coding assessments and technical concepts |
+| Professional Development | Communication and presentation skills |
 
 ---
 
 ## 🎯 Career Goals
 
-My goal is to become a technically strong software developer with practical development experience and the ability to solve real-world problems.
+My goal is to develop strong technical knowledge, practical software development experience, and the ability to solve real-world problems.
 
 My priorities:
 
 - Strengthen Data Structures and Algorithms.
 - Improve programming logic and problem-solving.
-- Develop deeper knowledge of Python and backend development.
+- Develop deeper knowledge of Python and Java.
 - Build reliable applications using databases and APIs.
 - Improve software engineering, testing, and debugging practices.
-- Explore full stack development, AI integration, and cloud technologies.
+- Explore full-stack development, AI integration, and cloud technologies.
 - Build meaningful projects and maintain a strong GitHub portfolio.
 - Prepare for technical interviews and coding assessments.
 - Complete MCA with strong technical knowledge and practical skills.
@@ -389,25 +411,45 @@ Outside software development, I enjoy reading, improving English communication, 
 - NSS Volunteer
 - Bharath Scouts & Guides Member
 
-These activities contribute to my learning in teamwork, responsibility, collaboration, and personal growth.
+These activities have contributed to my learning in teamwork, responsibility, collaboration, and personal growth.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=SamhithaBhatN&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SamhithaBhatN\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" alt="GitHub Statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SamhithaBhatN&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SamhithaBhatN\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Most Used Languages"/> \</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SamhithaBhatN&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamhithaBhatN&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=SamhithaBhatN&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SamhithaBhatN\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SamhithaBhatN&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ### 📈 Contribution Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=SamhithaBhatN&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SamhithaBhatN\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Activity Graph"/> \</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SamhithaBhatN&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity Graph" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/SamhithaBhatN](https://github.com/SamhithaBhatN)">     \<img src="[https://img.shields.io/badge/GitHub-SamhithaBhatN-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-SamhithaBhatN-black?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/samhithabhat31/](https://www.linkedin.com/in/samhithabhat31/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Samhitha%20Bhat-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Samhitha%20Bhat-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://www.codechef.com/users/samhitha_bhat](https://www.codechef.com/users/samhitha_bhat)">     \<img src="[https://img.shields.io/badge/CodeChef-samhitha__bhat-brown?style=for-the-badge&logo=codechef](https://img.shields.io/badge/CodeChef-samhitha__bhat-brown?style=for-the-badge\&logo=codechef)" alt="CodeChef"/>   \</a>   \<a href="[https://samhitha-portfolio.onrender.com/](https://samhitha-portfolio.onrender.com/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge\&logo=googlechrome)" alt="Portfolio"/>   \</a> \</p>
+<p align="left">
+  <a href="https://github.com/SamhithaBhatN">
+    <img src="https://img.shields.io/badge/GitHub-SamhithaBhatN-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/samhithabhat31/">
+    <img src="https://img.shields.io/badge/LinkedIn-Samhitha%20Bhat-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.codechef.com/users/samhitha_bhat">
+    <img src="https://img.shields.io/badge/CodeChef-samhitha__bhat-brown?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+  <a href="https://samhitha-portfolio.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 ---
 
@@ -417,7 +459,7 @@ These activities contribute to my learning in teamwork, responsibility, collabor
 
 Learn consistently. Build meaningfully. Solve problems. Embrace challenges. Improve through practice.
 
-Every concept learned, every problem solved, and every project built is a step toward becoming a better developer.
+Every concept learned, every problem solved, and every project built is a step towards becoming a better developer.
 
 **Code. Learn. Build. Grow. 🚀**
 
