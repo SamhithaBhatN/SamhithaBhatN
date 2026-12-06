@@ -118,9 +118,7 @@ A team-based academic project developed during the sixth semester of BCA to impr
 
 **Project Type:** BCA Sixth-Semester Team Project
 
-\<a href="[https://github.com/SamhithaBhatN/SnackQ](https://github.com/SamhithaBhatN/SnackQ)">
-&#x20; \<img src="[https://img.shields.io/badge/View%20Repository-SnackQ-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-SnackQ-black?style=for-the-badge\&logo=github)" alt="SnackQ Repository"/>
-\</a>
+\<a href="[https://github.com/SamhithaBhatN/SnackQ](https://github.com/SamhithaBhatN/SnackQ)">   \<img src="[https://img.shields.io/badge/View%20Repository-SnackQ-black?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20Repository-SnackQ-black?style=for-the-badge\&logo=github)" alt="SnackQ Repository"/> \</a>
 
 ### 4. Student Performance Analytics System
 
@@ -399,9 +397,7 @@ These activities contribute to my learning in teamwork, responsibility, collabor
 
 \<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=SamhithaBhatN&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SamhithaBhatN\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" alt="GitHub Statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SamhithaBhatN&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SamhithaBhatN\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Most Used Languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=SamhithaBhatN&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SamhithaBhatN\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=SamhithaBhatN&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SamhithaBhatN\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
 
 ### 📈 Contribution Graph
 
